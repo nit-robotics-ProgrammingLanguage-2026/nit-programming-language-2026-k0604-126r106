@@ -1,2 +1,17 @@
 #include <stdio.h>
-int main(void){int a;long s=0;scanf("%d",&a);if(a<0){printf("NG");return 0;}for(int i=1;;i++){if(i>a)break;if(i%3==0||i%5==0)continue;s+=i;}printf("%ld",s);return 0;}
+int main(void){
+    int 入力;
+    long 出力=0;
+    scanf("%d",&入力);
+    if(入力<0){
+        printf("NG");
+        return 0;
+    }
+    for(int 回数=1;;回数++){
+        if(回数>入力)break;//回数が入力を上回ったら終了
+        if(回数%3==0||回数%5==0)continue; //3と5の倍数は足さない
+        出力+=回数;
+    }
+    printf("%ld",出力);
+    return 0;
+}
